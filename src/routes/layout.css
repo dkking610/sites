@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-50: #111111;
+  --color-bg-100: #0D0D0D;
+  --color-bg-200: #080808;
+  --color-bg-300: #050505;
+
+  --color-surface-low: rgba(255, 255, 255, 0.035);
+  --color-surface-mid: rgba(255, 255, 255, 0.06);
+  
+  --color-border-thin: rgba(255, 255, 255, 0.10);
+  --color-border-heavy: rgba(255, 255, 255, 0.16);
+
+  --color-gold-primary: #D6B981;
+  --color-gold-hover: #C9A96A;
+  --color-cream-light: #F5E6C8;
+
+  --color-text-primary: #F5F5F0;
+  --color-text-secondary: #A3A3A3;
+  --color-text-muted: #737373;
+  
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Sora', sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #050505;
+  color: #F5F5F0;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* Premium Minimalist Card styling */
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.035);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.glass-border-glow:hover {
+  border-color: rgba(214, 185, 129, 0.3);
+}
+
+/* Smooth Scrolling Container Optimization */
+html.lenis {
+  height: auto;
+}
+
+.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+/* Custom Minimalist Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #111111;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D6B981;
+}
+
+/* Accent underline and hover styles */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #D6B981 0%, #F5E6C8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
