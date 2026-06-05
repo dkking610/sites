@@ -5,6 +5,11 @@
 	"type": "module",
 	"scripts": {
 		"dev": "vite dev",
+		"dev:api": "uvicorn ai_service.main:app --reload --host 127.0.0.1 --port 8000",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./jsconfig.json",
+		"test": "npm run test:frontend && npm run test:backend",
+		"test:frontend": "vitest run",
+		"test:backend": "python -m pytest ai_service/tests",
 		"build": "vite build",
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''"
@@ -14,9 +19,15 @@
 		"@sveltejs/kit": "^2.57.0",
 		"@sveltejs/vite-plugin-svelte": "^7.0.0",
 		"@tailwindcss/vite": "^4.2.2",
+		"@testing-library/svelte": "^5.2.8",
+		"@types/node": "^25.9.1",
+		"jsdom": "^25.0.1",
 		"svelte": "^5.55.2",
+		"svelte-check": "^4.3.4",
 		"tailwindcss": "^4.2.2",
-		"vite": "^8.0.7"
+		"typescript": "^5.9.3",
+		"vite": "^8.0.7",
+		"vitest": "^4.1.8"
 	},
 	"dependencies": {
 		"@lucide/svelte": "^1.17.0",
